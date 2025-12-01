@@ -1,0 +1,97 @@
+
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    background: #f4f4f4;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+
+.header {
+    background: #222;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h2 {
+    margin: 0;
+}
+
+
+.logout-btn {
+    background: #ff4d4d !important;
+}
+
+.logout-btn:hover {
+    background: #ff9999 !important;
+}
+
+
+.content {
+    flex: 1;
+    padding: 30px;
+}
+
+
+.admin-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.admin-card {
+    background: white;
+    color: #222;
+    width: 230px;
+    padding: 20px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    transition: 0.3s ease;
+    border: 1px solid #ddd;
+}
+
+.admin-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+    background: #f7f7f7;
+}
+
+.admin-card.logout {
+    background: #ffe3e3;
+    color: #b30000;
+    border: 1px solid #ffbdbd;
+}
+
+.admin-card.logout:hover {
+    background: #ffcccc;
+}
+
+
+.links a {
+    display: block;
+    margin: 10px 0;
+    color: #007bff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+.footer {
+    background: #222;
+    color: #bbb;
+    text-align: center;
+    padding: 15px 0;
+}

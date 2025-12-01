@@ -1,0 +1,152 @@
+
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+
+.header {
+    background: #222;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h2 {
+    margin: 0;
+}
+
+.header-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.admin-btn {
+    background: #ff9900;
+    color: #222;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.admin-btn:hover {
+    background: #6af657;
+}
+
+.contact-btn {
+    background: #ff9900;
+    color: #222;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background: #c4cd26;
+}
+
+
+.banner {
+    width: 100%;
+    height: 70vh;
+    position: relative;
+    background: url('../images/bgimg.jpg') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.banner::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); 
+}
+
+
+.banner-text {
+    position: relative;
+    font-size: 32px;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+.items-container {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.item-card {
+    width: 98%;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    gap: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    align-items: center;
+}
+
+.item-card img {
+    width: 207px;
+    height: 257px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.item-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.item-info h3 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.item-info p {
+    margin: 5px 0;
+}
+
+.book-btn {
+    margin-top: 10px;
+    padding: 10px 14px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 120px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.book-btn:hover {
+    background: #3399ff;
+}
+
+.footer {
+    background: #222;
+    color: #bbb;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+}
